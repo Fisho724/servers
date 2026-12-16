@@ -1,7 +1,7 @@
 [
     {
       "color": "00ff00",
-      "maxonline": 50,
+      "maxonline": 1000,
       "name": "PERSIK",
       "online": 0,
       "recommend": true,
