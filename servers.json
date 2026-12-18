@@ -1,10 +1,10 @@
-[{
-  "color": "00ff00",
-  "maxonline": 1000,
-  "name": "PERSIK",
-  "online": 0,
-  "recommend": true,
-  "edgar_host": "5.39.108.48",
-  "edgar_port": 1145,
-  "id": 1
-}]
+[
+  {
+    "ip": "5.39.108.48",
+    "port": 1145,
+    "x2": true,
+    "name": "PERSIK",
+    "online": 0,
+    "maxonline": 1000
+  }
+ ]
